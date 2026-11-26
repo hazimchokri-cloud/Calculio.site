@@ -467,13 +467,13 @@ function AppContent() {
     } else if (viewMode === 'about') {
       updateDocumentSeo({
         title: t('seo.aboutTitle', 'About Calculio - Free, Fast & Accessible Online Calculators'),
-        description: t('seo.aboutDescription', 'Learn about Calculio, our mission to simplify everyday math and financial calculations, our diverse tool categories, and our commitment to client-side privacy.'),
+        description: t('seo.aboutDescription', 'Learn about Calculio, an English-language platform of free online calculators for finance, health, math and unit conversions, built with transparent formulas.'),
         canonicalUrl: '/about'
       });
     } else if (viewMode === 'contact') {
       updateDocumentSeo({
         title: t('seo.contactTitle', 'Contact Us & Request a Calculator | Calculio Community Support'),
-        description: t('seo.contactDescription', 'Suggest new calculators, report calculation bugs, or connect with Calculio quantitative analysts and mathematical engineers.'),
+        description: t('seo.contactDescription', 'Contact Calculio to report an issue, share feedback or request a new free online calculator. We read every message.'),
         canonicalUrl: '/contact'
       });
     } else if (viewMode === 'sitemap') {

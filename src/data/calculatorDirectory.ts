@@ -426,7 +426,7 @@ export const CALCULATORS: CalculatorMeta[] = [
     featured: true,
     tags: ['percentage', 'percent', 'discount', 'percent change', 'increase', 'decrease', 'math'],
     seoTitle: 'Percentage Calculator: Formulas, Examples & Free Tool',
-    metaDescription: 'Free percentage calculator: find X% of Y, percentage change, difference and error. Clear formulas, step-by-step examples and common mistakes.',
+    metaDescription: 'Free online percentage calculator. Find X% of Y, percentage increase or decrease and percentage difference instantly with your own numbers.',
     metaKeywords: [
       'percentage calculator',
       'percent calculator',

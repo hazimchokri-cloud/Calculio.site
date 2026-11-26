@@ -106,9 +106,9 @@ function buildRoutes(): RouteConfig[] {
           description = post.metaDescription || post.excerpt;
           schema = buildArticleSchema(post, BASE_URL);
         } else if (cleanPath === 'about') {
-          description = 'About Calculio - Learn our mission to simplify everyday math and financial calculations, our editorial integrity, and client-side privacy.';
+          description = 'Learn about Calculio, an English-language platform of free online calculators for finance, health, math and unit conversions, built with transparent formulas.';
         } else if (cleanPath === 'contact') {
-          description = 'Contact Calculio support, report a calculation issue, or suggest a new calculation engine.';
+          description = 'Contact Calculio to report an issue, share feedback or request a new free online calculator. We read every message.';
         } else if (cleanPath === 'calculators') {
           description = 'Directory of all free online calculators across finance, fitness, math, conversions, business, real estate, and daily calculations.';
         } else if (cleanPath === 'blog') {

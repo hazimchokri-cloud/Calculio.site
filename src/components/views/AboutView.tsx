@@ -175,7 +175,7 @@ export const AboutView: React.FC<AboutViewProps> = ({
 
           <div className="space-y-4 text-base text-[#475569] leading-relaxed">
             <p>
-              {t('about.whoWeAreP1', 'Calculio is an open calculation resource designed to take the friction and confusion out of everyday math. Whether you are calculating monthly mortgage payments, figuring out compound interest on savings, checking your daily calorie requirements, or converting unit measurements, our tools provide clear, instant answers without unnecessary complexity.')}
+              {t('about.whoWeAreP1', 'Calculio (calculio.site) is an English-language platform of free online calculators for finance, health, math and unit conversions. It is an open calculation resource designed to take the friction and confusion out of everyday math. Whether you are calculating monthly mortgage payments, figuring out compound interest on savings, checking your daily calorie requirements, or converting unit measurements, our tools provide clear, instant answers without unnecessary complexity.')}
             </p>
             <p>
               {t('about.whoWeAreP2', 'We created Calculio because many online calculators today are difficult to use, hidden behind paywalls, cluttered with intrusive popups, or provide numbers without explaining what they mean. Calculio solves this by focusing on clean interfaces, transparent mathematical formulas, and helpful contextual summaries.')}

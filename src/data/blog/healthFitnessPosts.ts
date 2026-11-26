@@ -792,7 +792,7 @@ export const HEALTH_FITNESS_POSTS: BlogPost[] = [
     featured: false,
     tags: ['BMI Calculator', 'Body Mass Index', 'Adult BMI Categories', 'Child BMI Percentiles', 'Health Screening'],
     relatedCalculatorIds: ['bmi-calculator', 'body-fat-calculator', 'ideal-weight-calculator', 'bmr-calculator'],
-    metaDescription: 'Calculate your body mass index (BMI) from height and weight, understand metric and US BMI formulas, interpret adult categories and child percentiles, and learn key limitations.',
+    metaDescription: 'Use the free BMI calculator, learn the BMI formula, healthy weight ranges and how to read your result, with CDC and NHLBI sources.',
     metaKeywords: ['bmi calculator', 'body mass index', 'bmi formula', 'adult bmi categories', 'child bmi percentiles', 'healthy weight range'],
     keyTakeaways: [],
     faqs: [],

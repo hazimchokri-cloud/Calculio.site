@@ -19,7 +19,7 @@ export const MATH_POSTS: BlogPost[] = [
     tags: ['Percentage Calculator', 'Percent Calculator', 'Percentages', 'Percentage Change', 'Percentage Difference', 'Percent Error'],
     relatedCalculatorIds: ['percentage-calculator', 'fraction-calculator', 'decimal-calculator', 'sales-tax-calculator'],
     relatedBlogSlugs: ['how-to-calculate-a-percentage-step-by-step-guide', 'how-to-calculate-percentage-increase-and-decrease'],
-    metaDescription: 'Free percentage calculator: find X% of Y, percentage change, difference and error. Clear formulas, step-by-step examples and common mistakes.',
+    metaDescription: 'Learn the percentage formulas step by step, with worked examples, common mistakes to avoid and tips to check your own calculations.',
     metaKeywords: [
       'percentage calculator',
       'percent calculator',

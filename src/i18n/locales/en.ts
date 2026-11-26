@@ -240,7 +240,7 @@ export const enLocale: TranslationDictionary = {
     metricPlatform: 'Platform',
     whoWeAreBadge: 'Who We Are',
     whoWeAreTitle: 'Built to Simplify Everyday Calculations',
-    whoWeAreP1: 'Calculio is an open calculation resource designed to take the friction and confusion out of everyday math. Whether you are calculating monthly mortgage payments, figuring out compound interest on savings, checking your daily calorie requirements, or converting unit measurements, our tools provide clear, instant answers without unnecessary complexity.',
+    whoWeAreP1: 'Calculio (calculio.site) is an English-language platform of free online calculators for finance, health, math and unit conversions. It is an open calculation resource designed to take the friction and confusion out of everyday math. Whether you are calculating monthly mortgage payments, figuring out compound interest on savings, checking your daily calorie requirements, or converting unit measurements, our tools provide clear, instant answers without unnecessary complexity.',
     whoWeAreP2: 'We created Calculio because many online calculators today are difficult to use, hidden behind paywalls, cluttered with intrusive popups, or provide numbers without explaining what they mean. Calculio solves this by focusing on clean interfaces, transparent mathematical formulas, and helpful contextual summaries.',
     whoWeAreP3: 'Our tools are built to help everyday consumers, students, homeowners, and professionals make informed calculations quickly and effortlessly on any device.',
     missionBadge: 'Our Mission',
@@ -516,9 +516,9 @@ export const enLocale: TranslationDictionary = {
     blogTitle: 'Calculio Blog - Formulas, Amortization Math & Health Guides',
     blogDescription: 'Educational articles, mathematical proofs, and step-by-step calculation guides by quantitative financial analysts and kinesiology researchers.',
     aboutTitle: 'About Us & Editorial Standards | Calculio Precision Mathematics',
-    aboutDescription: 'Learn about Calculio\'s four-step mathematical verification process, expert review board, and client-side privacy commitments.',
+    aboutDescription: 'Learn about Calculio, an English-language platform of free online calculators for finance, health, math and unit conversions, built with transparent formulas.',
     contactTitle: 'Contact Us & Request a Calculator | Calculio Community Support',
-    contactDescription: 'Suggest new calculators, report calculation bugs, or connect with Calculio quantitative analysts and mathematical engineers.',
+    contactDescription: 'Contact Calculio to report an issue, share feedback or request a new free online calculator. We read every message.',
     sitemapTitle: 'XML Sitemap & Complete Directory Index | Calculio',
     sitemapDescription: 'Complete XML sitemap and directory index of all calculation engines, educational guides, and mathematical tools on Calculio.'
   }
